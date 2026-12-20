@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Open in Default Browser",
+            "runtimeExecutable": "/usr/bin/open",
+            "args": [
+                "${workspaceFolder}/catcher-catcher/index.html"
+            ]
+        }
+    ]
+}
