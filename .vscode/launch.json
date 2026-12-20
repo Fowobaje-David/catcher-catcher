@@ -7,7 +7,7 @@
             "name": "Open in Default Browser",
             "runtimeExecutable": "/usr/bin/open",
             "args": [
-                "${workspaceFolder}/catcher-catcher/index.html"
+                "${workspaceFolder}/index.html"
             ]
         }
     ]
